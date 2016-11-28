@@ -20,7 +20,7 @@ Both may have some advances for their own purposes, but they strive against look
 
 ***
 The result can be seen in the subfolders of this repository.
-For example:
-![Curiculum Vitae](https://github.com/koenik/application-credentials/blob/master/cover_sheet/cover_sheet.pdf)
+I changed my identity so everybody can make whatever he/she/it likes with the templates provided.
+![Curiculum Vitae](https://github.com/koenik/application-credentials/blob/master/curriculum_vitae/photoA.jpg)
 I like the result, which comes with highest priority.
 The code is a mess, i will work on this later. Promised.
